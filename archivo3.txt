@@ -1,0 +1,14 @@
+import java.util.scanner;
+
+public class ejemplo{
+    public static void (main){
+        String nombre;
+        Scanner sn = new Scanner(System.in)
+
+        System.out.Println("Inicio de sesión");
+        System.out.Print("Ingrese su nombre: ");
+        nombre = sn.nextLine();
+        System.out.Println("Bienvenido: "+ nombre);
+
+    }
+}
