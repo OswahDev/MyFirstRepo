@@ -1,3 +1,9 @@
 Nate enojado
 Carlos
 Manuel
+
+#include <stdio.h>
+
+int main(){
+    printf("hola mundo");
+}
