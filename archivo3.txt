@@ -1,14 +1,14 @@
-import java.util.scanner;
+import java.util.Scanner;
 
 public class ejemplo{
-    public static void (main){
+    public static void main(String[] args){ //Se colocaron argumentos correctos
         String nombre;
-        Scanner sn = new Scanner(System.in)
+        Scanner sn = new Scanner(System.in); //Se agregó un ';'
 
-        System.out.Println("Inicio de sesión");
-        System.out.Print("Ingrese su nombre: ");
+        System.out.println("Inicio de sesión"); // 'p' minúscula
+        System.out.print("Ingrese su nombre: "); // 'p' minúscula
         nombre = sn.nextLine();
-        System.out.Println("Bienvenido: "+ nombre);
+        System.out.println("Bienvenido: "+ nombre); // 'p' minúscula
 
     }
 }
